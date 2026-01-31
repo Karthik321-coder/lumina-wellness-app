@@ -18,22 +18,22 @@
     "deploy:vercel": "npm run build && vercel --prod"
   },
   "devDependencies": {
+    "@capacitor/cli": "8.0.2",
     "typescript": "~5.9.3",
     "vite": "^7.2.4"
   },
   "dependencies": {
     "@capacitor/android": "^8.0.2",
-    "@capacitor/app": "^8.0.0",
-    "@capacitor/cli": "^8.0.2",
-    "@capacitor/core": "^8.0.2",
-    "@capacitor/haptics": "^8.0.0",
+    "@capacitor/app": "8.0.0",
+    "@capacitor/core": "8.0.2",
+    "@capacitor/haptics": "8.0.0",
     "@capacitor/ios": "^8.0.2",
-    "@capacitor/keyboard": "^8.0.0",
+    "@capacitor/keyboard": "8.0.0",
     "@capacitor/local-notifications": "^8.0.0",
     "@capacitor/preferences": "^8.0.0",
     "@capacitor/push-notifications": "^8.0.0",
     "@capacitor/splash-screen": "^8.0.0",
-    "@capacitor/status-bar": "^8.0.0",
+    "@capacitor/status-bar": "8.0.0",
     "@radix-ui/react-dialog": "^1.1.15",
     "@radix-ui/react-progress": "^1.1.8",
     "@radix-ui/react-tabs": "^1.1.13",

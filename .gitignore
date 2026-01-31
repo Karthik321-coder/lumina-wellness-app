@@ -45,3 +45,5 @@ ios/App/build/
 *.sln
 *.sw?
 Thumbs.db
+
+.vercel
