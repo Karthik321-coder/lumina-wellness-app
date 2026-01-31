@@ -1,0 +1,14 @@
+# Robots.txt for Lumina Wellness App
+# https://www.robotstxt.org/
+
+User-agent: *
+Allow: /
+
+# Block access to API routes (if any)
+Disallow: /api/
+
+# Block access to admin routes (if any)
+Disallow: /admin/
+
+# Sitemap location
+Sitemap: https://lumina-wellness.app/sitemap.xml

@@ -1,0 +1,45 @@
+{
+  "appName": "Lumina - Wellness Tracker",
+  "shortDescription": "Your personal wellness companion - track habits, mood & meditations",
+  "category": "Health & Fitness",
+  "contentRating": "Everyone",
+  "privacyPolicyUrl": "https://lumina-wellness.app/privacy",
+  "supportEmail": "support@lumina-wellness.app",
+  "version": "1.0.0",
+  "packageName": "app.lumina.wellness",
+  
+  "fullDescription": "🌟 LUMINA - Your Complete Wellness Journey\n\nTransform your daily life with Lumina, the all-in-one wellness app designed to help you build healthy habits, track your mood, and achieve inner peace.\n\n✨ KEY FEATURES:\n\n📊 SMART DASHBOARD\n• Real-time wellness score tracking\n• Visual progress charts and insights\n• Weekly and monthly trends analysis\n\n🧘 MEDITATION & BREATHING\n• Guided breathing exercises\n• Multiple breathing techniques (Box, 4-7-8, Calm)\n• Meditation timer with ambient sounds\n\n😊 MOOD TRACKING\n• Daily mood logging with notes\n• Emotion pattern recognition\n• Understand your emotional trends\n\n🎯 HABIT BUILDING\n• Create custom healthy habits\n• Daily streak tracking\n• Achievement milestones\n\n🍎 NUTRITION LOGGING\n• Quick meal tracking\n• Calorie and water intake monitoring\n• Nutrition insights\n\n💤 SLEEP TRACKING\n• Log sleep hours\n• Track sleep quality\n• Identify sleep patterns\n\n🏃 ACTIVITY MONITORING\n• Exercise logging\n• Step counting integration\n• Activity goals\n\n🌙 DARK MODE\n• Beautiful dark theme\n• Easy on the eyes\n• Battery efficient\n\n🔒 PRIVACY FIRST\n• Your data stays on your device\n• Optional cloud backup\n• No ads, no tracking\n\nStart your wellness journey today with Lumina!\n\nDownload now and take the first step towards a healthier, happier you.",
+  
+  "keywords": [
+    "wellness",
+    "health tracker",
+    "mood tracker",
+    "habit tracker",
+    "meditation",
+    "breathing exercises",
+    "mindfulness",
+    "sleep tracker",
+    "fitness",
+    "mental health",
+    "self care",
+    "daily habits",
+    "wellness score",
+    "health app"
+  ],
+  
+  "screenshots": {
+    "phone": [
+      "screenshot-dashboard.png",
+      "screenshot-mood.png",
+      "screenshot-breathing.png",
+      "screenshot-habits.png",
+      "screenshot-analytics.png"
+    ],
+    "tablet": [
+      "screenshot-tablet-dashboard.png",
+      "screenshot-tablet-analytics.png"
+    ]
+  },
+  
+  "releaseNotes": "🎉 Initial Release v1.0.0\n\n• Complete wellness dashboard with real-time tracking\n• Mood logging with emotion patterns\n• Guided breathing exercises (Box, 4-7-8, Calm)\n• Custom habit creation and streak tracking\n• Sleep and nutrition logging\n• Beautiful dark theme interface\n• Offline-first with optional cloud sync\n• Privacy-focused design"
+}
